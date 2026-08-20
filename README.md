@@ -129,3 +129,4 @@ lib/
   cart-store.ts     # state keranjang + penyimpanan localStorage
   order.ts          # teks ringkasan pesanan untuk disalin
 ```
+# Deploy test
