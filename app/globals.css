@@ -1,26 +1,35 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-lora), Georgia, "Times New Roman", serif;
+
+  --color-navy-950: #050d1b;
+  --color-navy-900: #0b1c33;
+  --color-navy-800: #12294a;
+  --color-navy-700: #1b3a63;
+
+  --color-gold-300: #e6cd8e;
+  --color-gold-400: #cfa94f;
+
+  --color-accent-600: #c2410c;
+  --color-accent-700: #9a3412;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-slate-50);
+  color: var(--color-navy-900);
+  font-family: var(--font-sans);
+}
+
+/* Sisakan ruang untuk bar keranjang yang menempel di bawah layar (mobile). */
+@media (max-width: 639px) {
+  body {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
 }
