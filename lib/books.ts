@@ -18,6 +18,7 @@ export const BOOKS: Book[] = [
     title: "Ilmu Negara",
     author: "Prof. Dr. Bintan R. Saragih, S.H.",
     price: 162000,
+    cover: "/covers/ilmu-negara.jpg",
   },
   {
     no: 2,
@@ -27,6 +28,7 @@ export const BOOKS: Book[] = [
     shortTitle: "Desain Konstitusi Keseimbangan Bermartabat",
     author: "Dr. Dwi Putra Nugraha, S.H., M.H.",
     price: 155000,
+    cover: "/covers/desain-konstitusi.jpg",
   },
   {
     no: 3,

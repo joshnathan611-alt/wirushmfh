@@ -44,8 +44,8 @@ kolom `cover` pada buku terkait:
 cover: "/covers/nama-file.jpg",
 ```
 
-Buku tanpa `cover` otomatis menampilkan kotak bernomor. Saat ini buku
-nomor 1 (Ilmu Negara) dan nomor 2 (Desain Konstitusi) belum ada covernya.
+Buku tanpa `cover` otomatis menampilkan kotak bernomor. Saat ini
+kedelapan buku sudah ada covernya.
 
 **Ganti rekening atau link form** — edit `lib/config.ts`.
 
