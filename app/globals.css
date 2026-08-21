@@ -4,32 +4,27 @@
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-serif: var(--font-lora), Georgia, "Times New Roman", serif;
 
-  --color-navy-950: #050d1b;
-  --color-navy-900: #0b1c33;
-  --color-navy-800: #12294a;
-  --color-navy-700: #1b3a63;
+  /* Warna diambil dari logo Kabinet Prakarsa */
+  --color-cream-50: #fdfaf4;
+  --color-cream-100: #f7efe0;
+  --color-cream-200: #ecdcbe;
 
-  --color-gold-300: #e6cd8e;
-  --color-gold-400: #cfa94f;
+  --color-gold-500: #c08b3e;
+  --color-gold-600: #a3702c;
 
-  --color-accent-600: #c2410c;
-  --color-accent-700: #9a3412;
+  --color-ink-700: #6b503f;
+  --color-ink-900: #3a2317;
+
+  --color-flame-600: #d2400c;
+  --color-flame-700: #ab3208;
 }
 
 html {
-  scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background-color: var(--color-slate-50);
-  color: var(--color-navy-900);
+  background-color: var(--color-cream-50);
+  color: var(--color-ink-900);
   font-family: var(--font-sans);
-}
-
-/* Sisakan ruang untuk bar keranjang yang menempel di bawah layar (mobile). */
-@media (max-width: 639px) {
-  body {
-    padding-bottom: env(safe-area-inset-bottom);
-  }
 }

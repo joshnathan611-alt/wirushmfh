@@ -1,17 +1,21 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Lora } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { SITE } from "@/lib/config";
 
-const inter = Inter({
+// Font disimpan di repo (bukan next/font/google) supaya build tidak
+// bergantung pada koneksi ke Google Fonts dan hasilnya selalu sama.
+const inter = localFont({
+  src: "./fonts/inter.woff2",
   variable: "--font-inter",
-  subsets: ["latin"],
+  weight: "400 800",
   display: "swap",
 });
 
-const lora = Lora({
+const lora = localFont({
+  src: "./fonts/lora.woff2",
   variable: "--font-lora",
-  subsets: ["latin"],
+  weight: "600 700",
   display: "swap",
 });
 
@@ -27,7 +31,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0b1c33",
+  themeColor: "#fdfaf4",
 };
 
 export default function RootLayout({
@@ -40,9 +44,7 @@ export default function RootLayout({
       lang="id"
       className={`${inter.variable} ${lora.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col">
-        {children}
-      </body>
+      <body className="min-h-full">{children}</body>
     </html>
   );
 }
