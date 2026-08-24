@@ -79,6 +79,14 @@ export const BOOKS: Book[] = [
     price: 155000,
     cover: "/covers/kuhp-kuhap.jpg",
   },
+  {
+    no: 9,
+    id: "ilmu-negara-hertanto",
+    title: "Ilmu Negara",
+    author: "Dr. Ari Wahyudi Hertanto, S.H., M.H.",
+    price: 160000,
+    cover: "/covers/ilmu-negara-hertanto.jpg",
+  },
 ];
 
 const BY_ID = new Map(BOOKS.map((book) => [book.id, book]));

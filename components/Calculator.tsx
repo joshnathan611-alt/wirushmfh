@@ -97,8 +97,13 @@ export default function Calculator() {
 
   async function salinRincian() {
     const teks = [
+      // Penulis ikut disebut supaya buku berjudul sama tetap bisa dibedakan
+      // oleh penerima pesanan.
       ...dipilih.map(
-        (book) => `${book.title} (${jumlah[book.id]}x) - ${formatIDR(book.price * jumlah[book.id])}`,
+        (book) =>
+          `${book.title} (${book.author}) - ${jumlah[book.id]}x - ${formatIDR(
+            book.price * jumlah[book.id],
+          )}`,
       ),
       `TOTAL: ${totalTeks}`,
     ].join("\n");
